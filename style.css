@@ -1,3 +1,26 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#innerdiv {
+    border: 6px solid rgba(255, 255, 255, 0.3);
+    padding: 10px;
+    margin: 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+    
+}
+
+#outerdiv {
+    border: 6px solid rgba(255, 255, 255, 0.3);
+    padding: 10px;
+    margin: 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+
+
 
 h1 {
     color: rgb(255, 99, 71);
@@ -61,7 +84,7 @@ img {
 
 .section {
     /* make this section roughly one-third of the viewport height */
-    min-height: 25vh;
+    min-height: 20vh;
     box-sizing: border-box;
     padding: 2px 2px;
     margin: 18px auto;
@@ -86,4 +109,5 @@ img {
     border: 2px solid rgba(1, 234, 1, 0.3);
 }
 /* Made this list section div code on my own */
+
 
